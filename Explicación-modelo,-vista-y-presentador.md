@@ -1,0 +1,1 @@
+http://www.develapps.com/es/noticias/modelo-vista-presentador-mvp-en-android
